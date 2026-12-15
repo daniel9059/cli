@@ -41,7 +41,7 @@
     "@npmcli/run-script": "^7.0.1",
     "json-parse-even-better-errors": "^3.0.0",
     "proc-log": "^3.0.0",
-    "semver": "^7.3.7"
+    "semver": "^7.8.6"
   },
   "engines": {
     "node": "^16.14.0 || >=18.0.0"
